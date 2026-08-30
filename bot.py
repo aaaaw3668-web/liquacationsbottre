@@ -13,8 +13,8 @@ if not TELEGRAM_BOT_TOKEN:
     exit(1)
 
 # Пороги для алертов
-VOLUME_THRESHOLD = 50.0          # % роста объёма (turnover) за окно
-PRICE_INCREASE_THRESHOLD = 2.5   # % роста цены
+VOLUME_THRESHOLD = 3          # % роста объёма (turnover) за окно
+PRICE_INCREASE_THRESHOLD = 50   # % роста цены
 PRICE_DECREASE_THRESHOLD = -30.0 # % падения цены
 
 TIME_WINDOW = 60 * 5             # 5 минут в секундах
